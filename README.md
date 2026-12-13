@@ -2,7 +2,7 @@
 
 Woo Donations replaces WooCommerce shop language with donation language. It is for sites that use WooCommerce only for donations.
 
-The plugin keeps a fixed map of strings in PHP and swaps matching text as WooCommerce translates it. There is no settings screen, no database table, and no frontend script.
+The plugin keeps a fixed map of strings in PHP and swaps matching text as WooCommerce translates it. It also removes the Order Again button, related products, and cart item images. There is no settings screen, no database table, and no frontend script.
 
 ## Why it is fast
 
@@ -65,6 +65,12 @@ Completed-order emails use the site name:
 
 The checkout message for an email address that already has an account includes a login link.
 
+Donation sites also hide shop presentation that does not belong on a donation flow:
+
+- The Order Again button is removed from order details.
+- Related products are removed from donation product pages.
+- Cart and mini-cart item images are hidden.
+
 ## Custom wording
 
 Use the `woo_donations_strings` filter to change or add replacements. Register the filter before translations run. The map is keyed by text domain, original string, and context. Use an empty string for context when the original string has none.
@@ -77,6 +83,14 @@ add_filter(
 		return $strings;
 	}
 );
+```
+
+The presentation changes are on by default. A site can restore one of them with a filter:
+
+```php
+add_filter( 'woo_donations_remove_order_again', '__return_false' );
+add_filter( 'woo_donations_remove_related_products', '__return_false' );
+add_filter( 'woo_donations_hide_cart_images', '__return_false' );
 ```
 
 ## Settings that stay in place

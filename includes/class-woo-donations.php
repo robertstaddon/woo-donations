@@ -39,6 +39,9 @@ class Woo_Donations {
 			add_filter( 'gettext_with_context_' . $domain, array( __CLASS__, 'gettext_with_context' ), 20, 4 );
 			add_filter( 'ngettext_with_context_' . $domain, array( __CLASS__, 'ngettext_with_context' ), 20, 6 );
 		}
+
+		require_once WOO_DONATIONS_DIR . 'includes/class-woo-donations-presentation.php';
+		Woo_Donations_Presentation::init();
 	}
 
 	/**

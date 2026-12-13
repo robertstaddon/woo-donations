@@ -2,9 +2,11 @@
 
 All notable changes to Woo Donations are recorded here.
 
-## Unreleased
+## 1.1.0 - 2026-12-12
 
-- Rename the plugin slug, text domain, and update path to `woo-donations`.
+- Remove the Order Again button from order details on donation sites.
+- Remove related products from donation product pages.
+- Hide cart and mini-cart item images.
 
 ## 1.0.0 - 2026-12-12
 
@@ -19,3 +21,4 @@ Initial release.
 - Allow sites to override replacements with the `woo_donations_strings` filter.
 - Declare compatibility with WooCommerce High-Performance Order Storage.
 - Leave page titles, Name Your Price labels, Direct Checkout button text, account menu labels, and email subjects in their existing settings.
+- Rename the plugin slug, text domain, and update path to `woo-donations`.
