@@ -23,13 +23,13 @@ WooCommerce Subscriptions and WooCommerce Square are optional. Their donation wo
 
 ## Installation
 
-1. Copy the `woocommerce-donations` folder into `wp-content/plugins/`.
+1. Copy the `woo-donations` folder into `wp-content/plugins/`.
 2. Activate **Woo Donations** on the Plugins screen.
 3. Leave WooCommerce active. If WooCommerce is inactive, administrators see a notice and no replacements run.
 
 Updates are delivered by Abundant Updates from:
 
-`https://manage.abundantdesigns.com/wp-json/update-server/woocommerce-donations/`
+`https://manage.abundantdesigns.com/wp-json/update-server/woo-donations/`
 
 This plugin does not include its own update client.
 

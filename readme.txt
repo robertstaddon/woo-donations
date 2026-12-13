@@ -22,7 +22,7 @@ Page titles, Name Your Price labels, Direct Checkout button text, account menu l
 
 == Installation ==
 
-1. Upload the plugin to `/wp-content/plugins/woocommerce-donations/`.
+1. Upload the plugin to `/wp-content/plugins/woo-donations/`.
 2. Activate Woo Donations.
 3. Keep WooCommerce active.
 

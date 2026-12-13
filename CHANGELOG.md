@@ -2,6 +2,10 @@
 
 All notable changes to Woo Donations are recorded here.
 
+## Unreleased
+
+- Rename the plugin slug, text domain, and update path to `woo-donations`.
+
 ## 1.0.0 - 2026-12-12
 
 Initial release.

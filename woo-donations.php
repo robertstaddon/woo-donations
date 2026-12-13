@@ -8,10 +8,10 @@
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
- * Text Domain: woocommerce-donations
+ * Text Domain: woo-donations
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Update URI: https://manage.abundantdesigns.com/wp-json/update-server/woocommerce-donations/
+ * Update URI: https://manage.abundantdesigns.com/wp-json/update-server/woo-donations/
  *
  * @package WooDonations
  */
@@ -45,7 +45,7 @@ function woo_donations_missing_woocommerce_notice(): void {
 	}
 
 	echo '<div class="notice notice-error"><p>';
-	echo esc_html__( 'Woo Donations requires WooCommerce to be installed and active.', 'woocommerce-donations' );
+	echo esc_html__( 'Woo Donations requires WooCommerce to be installed and active.', 'woo-donations' );
 	echo '</p></div>';
 }
 
